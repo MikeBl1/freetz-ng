@@ -26,18 +26,9 @@ sec_begin "$(lang de:"Authentifizierung" en:"Authentification")"
 cgi_print_checkbox "httpd_newlogin" "$MOD_HTTPD_NEWLOGIN" "$(lang de:"Neue Loginversion mit Session-ID" en:"New login with session id")"
 if [ "$MOD_HTTPD_NEWLOGIN" == yes ]; then
 echo "<p>"
-cgi_print_textline "httpd_sessiontimeout" "$MOD_HTTPD_SESSIONTIMEOUT" 5 "$(lang de:"Session-ID Timeout:" en:"Session id timeout:") " " $(lang de:"Sekunden" en:"seconds")"
+cgi_print_textline "httpd_timeout" "$MOD_HTTPD_TIMEOUT" 4 "$(lang de:"Abmeldung bei Inaktivit&auml;t:" en:"Logout on inactivity:") " " $(lang de:"Minuten (0 = kein Timeout)" en:"minutes (0 = no timeout)")"
 echo "</p>"
 fi
-cgi_print_checkbox_p "httpd_csrf_rudi" "$MOD_HTTPD_CSRF_RUDI" "$(lang de:"CSRF-Ausnahme f&uuml;r Legacy-Apps (Rudi-Shell via GET)" en:"CSRF exception for legacy apps (Rudi shell via GET)")"
-
-cat << EOF
-<script >
-var conftext='$(lang de:"Standard PW ist \"freetz\".\\n\\nDas PW kann in Konsole so gesetzt werden:" en:"Default password is \"freetz\".\\n\\nYou can set the PW in console with this command:")\\necho -n \"freetz\" | md5sum | sed \"s/ .*//\" > /tmp/flash/mod/webmd5\\n'
-var el=document.getElementById('httpd_newlogin_yes');
-el.onchange=function(){ if (this.checked){ this.checked = confirm(conftext) ? true : false;}; };
-</script>
-EOF
 
 sec_end
 sec_begin "$(lang de:"Erweiterte Einstellungen" en:"Advanced settings")"
@@ -67,10 +58,10 @@ cgi_print_checkbox "mounted_temp" "$MOD_MOUNTED_TEMP" "$(lang de:"Tempor&auml;r"
 cat << EOF
 </p>
 EOF
-if [ -r "/usr/lib/cgi-bin/mod/box_info.cgi" -o -r "/usr/lib/cgi-bin/mod/flash_info.cgi" -o -r "/usr/lib/cgi-bin/mod/info.cgi" ]; then
+if [ -r "/usr/lib/cgi-bin/mod/avm_info.cgi" -o -r "/usr/lib/cgi-bin/mod/flash_info.cgi" -o -r "/usr/lib/cgi-bin/mod/info.cgi" ]; then
 	echo "<p> $(lang de:"Zus&auml;tzliche Status-Seiten" en:"Additional status pages"):"
 
-	if [ -r "/usr/lib/cgi-bin/mod/box_info.cgi" ]; then
+	if [ -r "/usr/lib/cgi-bin/mod/avm_info.cgi" ]; then
 		cgi_print_checkbox "show_box_info" "$MOD_SHOW_BOX_INFO" "$(lang de:"AVM-Info" en:"AVM info")"
 	fi
 	if [ -r "/usr/lib/cgi-bin/mod/flash_info.cgi" ]; then

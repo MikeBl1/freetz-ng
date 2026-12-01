@@ -5,7 +5,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
 ### A
 
-  * **[ACME.sh 3.1.6](../../docs/make/acme.md)<a id='acme'></a>**<br>
+  * **[ACME.sh 3.1.7](../../docs/make/acme.md)<a id='acme'></a>**<br>
     A pure Unix shell script implementing ACME client protocol.
 
   * **[Apache2 2.4.71 (binary only)](../../docs/make/apache2.md)<a id='apache2'></a>**<br>
@@ -57,13 +57,13 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[Bftpd 6.7](../../docs/make/bftpd.md)<a id='bftpd'></a>**<br>
     Small FTP Server
-     - [Zusätzliche Benutzer einrichten](../../docs/make/bftpd.md#zusätzliche-benutzer-einrichten)
+     - [Zusätzliche Benutzer einrichten](../../docs/make/bftpd.md#zusatzliche-benutzer-einrichten)
      - [Bestehende (persistente) Benutzer modifizieren](../../docs/make/bftpd.md#bestehende-persistente-benutzer-modifizieren)
 
   * **<u>bfusb: AVM BlueFRITZ! USB stick support (binary only)</u><a id='bfusb'></a>**<br>
     This package adds support for the AVM BlueFRITZ! USB stick.
 
-  * **[BIND 9.11.37/9.20.30](../../docs/make/bind.md)<a id='bind'></a>**<br>
+  * **[BIND 9.11.37/9.20.31](../../docs/make/bind.md)<a id='bind'></a>**<br>
     BIND is a suite of software for interacting with the Domain Name System (DNS). The name BIND stands for "Berkeley Internet Name Daemon".
      - [named.conf](../../docs/make/bind.md#namedconf)
 
@@ -164,14 +164,14 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[davfs2 1.5.2/1.7.3](../../docs/make/davfs2.md)<a id='davfs2'></a>**<br>
     davfs is a Linux file system driver that allows you to mount a WebDAV server as a disk drive. WebDAV is an extension to HTTP/1.1 that allows remote collaborative authoring of Web resources, defined in RFC 4918.
-     - [Einführung](../../docs/make/davfs2.md#einführung)
+     - [Einführung](../../docs/make/davfs2.md#einfuhrung)
      - [Was ist WebDAV?](../../docs/make/davfs2.md#was-ist-webdav)
      - [Was ist davfs2?](../../docs/make/davfs2.md#was-ist-davfs2)
      - [Anwendungen](../../docs/make/davfs2.md#anwendungen)
      - [Paket in die Firmware einbauen](../../docs/make/davfs2.md#paket-in-die-firmware-einbauen)
-     - [Verschlüsselung mit Zertifikaten](../../docs/make/davfs2.md#verschlüsselung-mit-zertifikaten)
+     - [Verschlüsselung mit Zertifikaten](../../docs/make/davfs2.md#verschlusselung-mit-zertifikaten)
      - [Einstellungen/ Optionen](../../docs/make/davfs2.md#einstellungen-optionen)
-     - [Weiterführende Threads im IPPF](../../docs/make/davfs2.md#weiterführende-threads-im-ippf)
+     - [Weiterführende Threads im IPPF](../../docs/make/davfs2.md#weiterfuhrende-threads-im-ippf)
 
   * **<u>dbus: D-Bus 1.13.18 - DEPRECATED</u><a id='dbus'></a>**<br>
     D-Bus is a message bus system, a simple way for applications to talk to one another. In addition to interprocess communication, D-Bus helps coordinate process lifecycle; it makes it simple and reliable to code a "single instance" application or daemon, and to launch applications and daemons on demand when their services are needed.
@@ -217,8 +217,8 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Beispiel 2](../../docs/make/dnsmasq.md#beispiel-2)
      - [DHCP Server](../../docs/make/dnsmasq.md#dhcp-server)
      - [Beispiel](../../docs/make/dnsmasq.md#beispiel)
-     - [Einträge in der Hosts-Liste](../../docs/make/dnsmasq.md#einträge-in-der-hosts-liste)
-     - [DHCP-Hosts Einträge --dhcp-host](../../docs/make/dnsmasq.md#dhcp-hosts-einträge---dhcp-host)
+     - [Einträge in der Hosts-Liste](../../docs/make/dnsmasq.md#eintrage-in-der-hosts-liste)
+     - [DHCP-Hosts Einträge --dhcp-host](../../docs/make/dnsmasq.md#dhcp-hosts-eintrage---dhcp-host)
      - [DHCP Boot](../../docs/make/dnsmasq.md#dhcp-boot)
      - [TFTP Server](../../docs/make/dnsmasq.md#tftp-server)
      - [Beispiel](../../docs/make/dnsmasq.md#beispiel)
@@ -240,8 +240,8 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Zugang zur Fritzbox von außerhalb](../../docs/make/dropbear.md#zugang-zur-fritzbox-von-außerhalb)
      - [Zugang zum Webinterface der Fritzbox oder anderen Diensten im Heimnetz von außerhalb (z.B. hinter einem Proxy)](../../docs/make/dropbear.md#zugang-zum-webinterface-der-fritzbox-oder-anderen-diensten-im-heimnetz-von-außerhalb-zb-hinter-einem-proxy)
      - [Zugang zu anderen Rechnern mit der Fritzbox](../../docs/make/dropbear.md#zugang-zu-anderen-rechnern-mit-der-fritzbox)
-     - [mögliche Anwendung von ssh](../../docs/make/dropbear.md#mögliche-anwendung-von-ssh)
-     - [mögliche Probleme](../../docs/make/dropbear.md#mögliche-probleme)
+     - [mögliche Anwendung von ssh](../../docs/make/dropbear.md#mogliche-anwendung-von-ssh)
+     - [mögliche Probleme](../../docs/make/dropbear.md#mogliche-probleme)
      - [Verbindungsaufbau beschleunigen](../../docs/make/dropbear.md#verbindungsaufbau-beschleunigen)
 
   * **[dtach 0.9 (binary only)](../../docs/make/dtach.md)<a id='dtach'></a>**<br>
@@ -267,7 +267,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[emailrelay: E-MailRelay 1.9 - DEPRECATED](../../docs/make/emailrelay.md)<a id='emailrelay'></a>**<br>
     E-MailRelay is a simple store-and-forward message transfer agent and proxy server. It runs on Unix-like operating systems (including Linux), and on Windows. When used as proxy server the E-MailRelay program (emailrelay) runs in the background and accepts e-mail from local e-mail client programs (KMail, Outlook etc.) or from the outside world, using the SMTP protocol. As soon as an e-mail message is received it is forwarded on to the next SMTP server for onward delivery. This becomes more useful when you add in your own message processing: as each message is received it can be passed one of your programs for editing, filtering, encrypting etc. When used as a store-and-forward transfer agent E-Mail- Relay runs in two modes: the storage daemon part, and the forwarding agent. The storage daemon waits for incoming mail and stores anything it receives in a spool directory. As a forwarding agent E-MailRelay pulls messages out of the	spool directory and passes them on to a remote server -- perhaps your ISP mail server. E-MailRelay can also run as a POP3 server so that e-mail client programs can read the spooled messages.
-     - [Hilfe für die Konfiguration](../../docs/make/emailrelay.md#hilfe-für-die-konfiguration)
+     - [Hilfe für die Konfiguration](../../docs/make/emailrelay.md#hilfe-fur-die-konfiguration)
 
   * **[Empty 0.6.23d (binary only) - DEPRECATED](../../docs/make/empty.md)<a id='empty'></a>**<br>
     empty is an utility that provides an interface to execute and/or interact with processes under pseudo-terminal sessions (PTYs). This tool is definitely useful in programming of shell scripts designed to communicate with interactive programs like telnet, ssh, ftp, etc. In some cases, empty can be the simplest replacement for TCL/expect or other similar programming tools.
@@ -286,7 +286,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
   * **[FFmpeg 5.1.10/7.1.5](../../docs/make/ffmpeg.md)<a id='ffmpeg'></a>**<br>
     FFmpeg is a complete, cross-platform solution to record, convert and stream audio and video.
 
-  * **[Fontconfig 2.17.1/2.18.3 (binary only)](../../docs/make/fontconfig.md)<a id='fontconfig'></a>**<br>
+  * **[Fontconfig 2.17.1/2.18.4 (binary only)](../../docs/make/fontconfig.md)<a id='fontconfig'></a>**<br>
     Fontconfig is a library for configuring and customizing font access. This package adds /etc/fontsfonts.conf
 
   * **[fortune 1.2 - DEPRECATED](../../docs/make/fortune.md)<a id='fortune'></a>**<br>
@@ -398,7 +398,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
     'Virtual' inetd package. Provides configuration framework for inetd. Requires a compatible inetd binary. (at the moment, only busybox inetd is supported)
      - [Benutzerdefiniert](../../docs/make/inetd.md#benutzerdefiniert)
      - [Konfiguration](../../docs/make/inetd.md#konfiguration)
-     - [Für Entwickler](../../docs/make/inetd.md#für-entwickler)
+     - [Für Entwickler](../../docs/make/inetd.md#fur-entwickler)
 
   * **[infozip: Info-ZIP 3.0 (binary only) - DEPRECATED](../../docs/make/infozip.md)<a id='infozip'></a>**<br>
     Info-ZIP's purpose is to provide free, portable, high-quality versions of the Zip compressor-archiver utilities that are compatible with the the DOS-based PKZIP by PKWARE, Inc.
@@ -409,7 +409,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Security](../../docs/make/iodine.md#security)
      - [Forwarding](../../docs/make/iodine.md#forwarding)
 
-  * **[iPerf3 3.3/3.22 (binary only)](../../docs/make/iperf.md)<a id='iperf'></a>**<br>
+  * **[iPerf3 3.3/3.22.1 (binary only)](../../docs/make/iperf.md)<a id='iperf'></a>**<br>
     iPerf3 is a tool for active measurements of the maximum achievable bandwidth on IP networks. It supports tuning of various parameters related to timing, buffers and protocols (TCP, UDP, SCTP with IPv4 and IPv6). For each test it reports the bandwidth, loss, and other parameters. S. https://github.com/esnet/iperf for more details.
 
   * **<u>IPsec-tools 0.7.2 - DEPRECATED</u><a id='ipsec-tools'></a>**<br>
@@ -449,6 +449,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
     Knockd is a port-knock server. It listens to all traffic on an ethernet (or PPP) interface, looking for special "knock" sequences of port-hits.
 
 ### L
+
+  * **[LAME 4.0 (binary only)](../../docs/make/lame.md)<a id='lame'></a>**<br>
+    Encode WAV audio as MP3.
 
   * **[LCD4linux 63fffafb](../../docs/make/lcd4linux.md)<a id='lcd4linux'></a>**<br>
     LCD4Linux is a small program that grabs information from the kernel and some subsystems and displays it on an external liquid crystal display.
@@ -502,6 +505,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[mod: Freetz(-MOD)](../../docs/make/mod.md)<a id='mod'></a>**<br>
     This package is mandatory
+     - [Weboberfläche](../../docs/make/mod.md#weboberflache)
      - [swap](../../docs/make/mod.md#swap)
      - [Udevmount](../../docs/make/mod.md#udevmount)
      - [get_ip](../../docs/make/mod.md#get-ip)
@@ -529,7 +533,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[nagios 2.11 (binary only) - DEPRECATED](../../docs/make/nagios.md)<a id='nagios'></a>**<br>
     Nagios is an Open Source host, service and network monitoring program.
-     - [Weiterführende Informationen](../../docs/make/nagios.md#weiterführende-informationen)
+     - [Weiterführende Informationen](../../docs/make/nagios.md#weiterfuhrende-informationen)
 
   * **[Nano 9.2/9.3 (binary only)](../../docs/make/nano.md)<a id='nano'></a>**<br>
     GNU GPL'd Pico clone with more functionality. GNU nano is a small and friendly text editor. Besides basic text editing, nano offers many extra features like an interactive search and replace, go to line and column number, auto-indentation, feature toggles and filename tab completion. The original goal for nano was a complete bug-for-bug compatible emulation of Pico, but nano's current goal is to be as compatible as possible while offering a superset of Pico's functionality. IMPORTANT NOTES: 1.) Selecting any option besides "Tiny binary" will make the nano binary bigger. The range is somewhere between 142 KB and 249 KB, depending on the options chosen. 2.) Please also be aware of the fact that changing any feature options results in an automatic rebuild of the package - just in case you were wondering. 3.) Note that UTF8 support and spell checking is disabled by default.
@@ -544,7 +548,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Wie installiere ich NcFTP?](../../docs/make/ncftp.md#wie-installiere-ich-ncftp)
      - [Wie starte ich NcFTP?](../../docs/make/ncftp.md#wie-starte-ich-ncftp)
      - [Wie ist der Befehl im upload.sh-Skript aufgebaut?](../../docs/make/ncftp.md#wie-ist-der-befehl-im-uploadsh-skript-aufgebaut)
-     - [Wie sieht der Befehl für ein download.sh Skript aus?](../../docs/make/ncftp.md#wie-sieht-der-befehl-für-ein-downloadsh-skript-aus)
+     - [Wie sieht der Befehl für ein download.sh Skript aus?](../../docs/make/ncftp.md#wie-sieht-der-befehl-fur-ein-downloadsh-skript-aus)
      - [Wie kann ich einen abweichenden Port nutzen?](../../docs/make/ncftp.md#wie-kann-ich-einen-abweichenden-port-nutzen)
 
   * **[ndas - DEPRECATED](../../docs/make/ndas.md)<a id='ndas'></a>**<br>
@@ -625,19 +629,19 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
   * **[OpenSSH 9.3p2/10.6p2](../../docs/make/openssh.md)<a id='openssh'></a>**<br>
     OpenSSH is the premier connectivity tool for remote login with the SSH protocol. It encrypts all traffic to eliminate eavesdropping, connection hijacking, and other attacks. In addition, OpenSSH provides a large suite of secure tunneling capabilities, several authentication methods, and sophisticated configuration options.
 
-  * **[OpenSSL 0.9.8zh/1.0.2u/1.1.1w/3.0.22/3.5.9 (binary only)](../../docs/make/openssl.md)<a id='openssl'></a>**<br>
+  * **[OpenSSL 0.9.8zh/1.0.2u/1.1.1w/3.0.22/3.5.10 (binary only)](../../docs/make/openssl.md)<a id='openssl'></a>**<br>
     This package contains the OpenSSL command-line utility.
 
   * **[OpenVPN 2.4.12/2.5.11/2.6.23/2.7.9](../../docs/make/openvpn.md)<a id='openvpn'></a>**<br>
     VPN Server
-     - [Häufige Fragen / Howto](../../docs/make/openvpn.md#häufige-fragen--howto)
+     - [Häufige Fragen / Howto](../../docs/make/openvpn.md#haufige-fragen--howto)
      - [Konfigurationsanleitung](../../docs/make/openvpn.md#konfigurationsanleitung)
      - [Portweiterleitung](../../docs/make/openvpn.md#portweiterleitung)
      - [Static Key](../../docs/make/openvpn.md#static-key)
      - [Zertifikate](../../docs/make/openvpn.md#zertifikate)
      - [Routing vs. Bridging](../../docs/make/openvpn.md#routing-vs-bridging)
      - [Fehlersuche: Ein paar Tips wenn es nicht gleich so klappt](../../docs/make/openvpn.md#fehlersuche-ein-paar-tips-wenn-es-nicht-gleich-so-klappt)
-     - [Verschlüsselung: Welcher "Cipher" ?](../../docs/make/openvpn.md#verschlüsselung-welcher-cipher-)
+     - [Verschlüsselung: Welcher "Cipher" ?](../../docs/make/openvpn.md#verschlusselung-welcher-cipher-)
      - [DNS & Redirect all clients' traffic](../../docs/make/openvpn.md#dns--redirect-all-clients-traffic)
      - [Diskussion](../../docs/make/openvpn.md#diskussion)
      - [Neue, simple GUI (GUI2)](../../docs/make/openvpn.md#neue-simple-gui-gui2)
@@ -657,7 +661,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
   * **<u>phonebook-tools: Phone book tools 1.0</u><a id='phonebook-tools'></a>**<br>
     A set of tools for reading and converting Fritz!Box phone book to such (easy parseable) formats like: - .csv (comma-separated values), or - .tsv (tab-separated values).
 
-  * **[PHP 5.6.40/8.2.35/8.3.36/8.4.27/8.5.12 (binary only)](../../docs/make/php.md)<a id='php'></a>**<br>
+  * **[PHP 5.6.40/8.2.36/8.3.37/8.4.28/8.5.13/8.6.0 (binary only)](../../docs/make/php.md)<a id='php'></a>**<br>
     PHP: Hypertext Preprocessor PHP is a widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML. Much of its syntax is borrowed from C, Java and Perl with a couple of unique PHP-specific features thrown in. The goal of the language is to allow web developers to write dynamically generated pages quickly.
      - [Memory usage](../../docs/make/php.md#memory-usage)
 
@@ -722,7 +726,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Build Configuration](../../docs/make/procps-ng.md#build-configuration)
      - [Known Limitations](../../docs/make/procps-ng.md#known-limitations)
 
-  * **[ProxyChains-NG 4.17](../../docs/make/proxychains-ng.md)<a id='proxychains-ng'></a>**<br>
+  * **[ProxyChains-NG 4.18](../../docs/make/proxychains-ng.md)<a id='proxychains-ng'></a>**<br>
     A preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies, tor is also supported. Usage: proxychains4 telnet mail.example.com 25
 
   * **[psl 0.21.5 (binary only)](../../docs/make/psl.md)<a id='psl'></a>**<br>
@@ -826,12 +830,12 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [AVM Konfiguration](../../docs/make/samba.md#avm-konfiguration)
      - [Freetz Konfiguration](../../docs/make/samba.md#freetz-konfiguration)
 
-  * **[Screen 4.9.1/5.0.2](../../docs/make/screen.md)<a id='screen'></a>**<br>
+  * **[Screen 4.9.1/5.0.3](../../docs/make/screen.md)<a id='screen'></a>**<br>
     Screen is a full-screen window manager that multiplexes a physical terminal between several processes, typically interactive shells. Each virtual terminal provides the functions of the DEC VT100 terminal and, in addition, several control functions from the ANSI X3.64 (ISO 6429) and ISO 2022 standards (e.g., insert/delete line and support for multiple character sets). There is a scrollback history buffer for each virtual terminal and a copy-and-paste mechanism that allows the user to move text regions between windows. When screen is called, it creates a single window with a shell in it (or the specified command) and then gets out of your way so that you can use the program as you normally would. Then, at any time, you can create new (full-screen) windows with other programs in them (including more shells), kill the current window, view a list of the active windows, turn output logging on and off, copy text between windows, view the scrollback history, switch between windows, etc. All windows run their programs completely independent of each other. Programs continue to run when their window is currently not visible and even when the whole screen session is detached from the users terminal.
      - [Bedienung](../../docs/make/screen.md#bedienung)
-     - [aushängen/detach](../../docs/make/screen.md#aushängendetach)
-     - [einhängen/attach](../../docs/make/screen.md#einhängenattach)
-     - [PuTTY-Tip: Änderung der Fensterbreite beim Screen-Start verhindern](../../docs/make/screen.md#putty-tip-änderung-der-fensterbreite-beim-screen-start-verhindern)
+     - [aushängen/detach](../../docs/make/screen.md#aushangendetach)
+     - [einhängen/attach](../../docs/make/screen.md#einhangenattach)
+     - [PuTTY-Tip: Änderung der Fensterbreite beim Screen-Start verhindern](../../docs/make/screen.md#putty-tip-anderung-der-fensterbreite-beim-screen-start-verhindern)
 
   * **[ser2net 3.5.4/4.6.8](../../docs/make/ser2net.md)<a id='ser2net'></a>**<br>
     Serial to network interface, allows TCP/UDP to serial port connections. Configuration format differs by version (see help).
@@ -851,7 +855,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[sispmctl 4.12 - DEPRECATED](../../docs/make/sispmctl.md)<a id='sispmctl'></a>**<br>
     sispmctl is an application enabling the use of the GEMBIRD SiS-PM (sispm) USB-controlled power-outlet device under Linux. Note that the device is also sold under different names, i.e. as "IntelliPlug" in Germany.
-     - [Einschränkung](../../docs/make/sispmctl.md#einschränkung)
+     - [Einschränkung](../../docs/make/sispmctl.md#einschrankung)
      - [Benutzung](../../docs/make/sispmctl.md#benutzung)
      - [Freetz Webinterface](../../docs/make/sispmctl.md#freetz-webinterface)
      - [Platzbedarf](../../docs/make/sispmctl.md#platzbedarf)
@@ -908,7 +912,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[Stunnel 5.82](../../docs/make/stunnel.md)<a id='stunnel'></a>**<br>
     Stunnel universal SSL proxy
-     - [Konfiguration](../../docs/make/stunnel.md#konfiguration)
+     - [HTTPS Zertifkat](../../docs/make/stunnel.md#https-zertifkat)
+     - [Services](../../docs/make/stunnel.md#services)
+     - [Hinweis](../../docs/make/stunnel.md#hinweis)
      - [Erweitert](../../docs/make/stunnel.md#erweitert)
 
   * **[Subversion 1.9.12/1.15.0](../../docs/make/subversion.md)<a id='subversion'></a>**<br>
@@ -922,7 +928,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[Sundtek DVB driver 130210.134617/170310.204343/210803.071224 - DEPRECATED](../../docs/make/sundtek.md)<a id='sundtek'></a>**<br>
     Sundtek closed-source linux driver daemon & client. To use this driver you have to run: export LD_PRELOAD=/usr/lib/libsundtekmediaclient.so
-     - [Parameter für 'mediaclient'](../../docs/make/sundtek.md#parameter-für-mediaclient)
+     - [Parameter für 'mediaclient'](../../docs/make/sundtek.md#parameter-fur-mediaclient)
      - [Treiber verwenden](../../docs/make/sundtek.md#treiber-verwenden)
      - [USB-Stick initialisieren](../../docs/make/sundtek.md#usb-stick-initialisieren)
      - [Weiteres](../../docs/make/sundtek.md#weiteres)
@@ -980,7 +986,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Remote Control](../../docs/make/tor.md#remote-control)
      - [obfsproxy](../../docs/make/tor.md#obfsproxy)
      - [Memory Usage](../../docs/make/tor.md#memory-usage)
-     - [Abhängigkeiten](../../docs/make/tor.md#abhängigkeiten)
+     - [Abhängigkeiten](../../docs/make/tor.md#abhangigkeiten)
      - [Diskussion](../../docs/make/tor.md#diskussion)
 
   * **[Transmission 3.00/4.1.4 (binary only)](../../docs/make/transmission.md)<a id='transmission'></a>**<br>
@@ -997,7 +1003,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
   * **[trickle 1.07 (binary only) - DEPRECATED](../../docs/make/trickle.md)<a id='trickle'></a>**<br>
     trickle is a simple and portable lightweight userspace bandwidth shaper, to rate limit the TCP connections of a given process or group of processes. It can run in collaborative mode (together with trickled) or in stand alone mode. trickle works by taking advantage of the unix loader preloading. Essentially it provides to the application, a new version of the functionality that is required to send and receive data through sockets. It then limits traffic based on delaying the sending and receiving of data over a socket. trickle runs entirely in userspace and does not require root privileges. *** Does NOT support statically linked executables!! WWW: http://monkey.org/~marius/trickle/
      - [Syntax](../../docs/make/trickle.md#syntax)
-     - [Beispiele für die Benutzung von trickle](../../docs/make/trickle.md#beispiele-für-die-benutzung-von-trickle)
+     - [Beispiele für die Benutzung von trickle](../../docs/make/trickle.md#beispiele-fur-die-benutzung-von-trickle)
 
 ### U
 
@@ -1049,6 +1055,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Dunkler Modus von v2](../../docs/make/vnstat.md#dunkler-modus-von-v2)
      - [Migration](../../docs/make/vnstat.md#migration)
 
+  * **<u>Voicemail-XML parser 1.0 (binary only)</u><a id='voicemail-xml'></a>**<br>
+    Parse FRITZ!OS call and answering machine lists for Callmonitor.
+
   * **[Vpnc 0.5.3 - DEPRECATED](../../docs/make/vpnc.md)<a id='vpnc'></a>**<br>
     Cisco IPSec VPN Client
 
@@ -1057,8 +1066,8 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Bekannte Probleme](../../docs/make/vsftpd.md#bekannte-probleme)
      - [Package ins Image einbinden](../../docs/make/vsftpd.md#package-ins-image-einbinden)
      - [Verwandte Themen](../../docs/make/vsftpd.md#verwandte-themen)
-     - [Freigaben und Benutzer für vsFTP in Freetz einrichten](../../docs/make/vsftpd.md#freigaben-und-benutzer-für-vsftp-in-freetz-einrichten)
-     - [Anmeldebildschirm bei vsftpd ändern](../../docs/make/vsftpd.md#anmeldebildschirm-bei-vsftpd-ändern)
+     - [Freigaben und Benutzer für vsFTP in Freetz einrichten](../../docs/make/vsftpd.md#freigaben-und-benutzer-fur-vsftp-in-freetz-einrichten)
+     - [Anmeldebildschirm bei vsftpd ändern](../../docs/make/vsftpd.md#anmeldebildschirm-bei-vsftpd-andern)
 
   * **[VTun 3.0.4 - DEPRECATED](../../docs/make/vtun.md)<a id='vtun'></a>**<br>
     Virtual tunnel client and server
@@ -1068,7 +1077,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
 ### W
 
-  * **[Wget 1.25.0 (binary only)](../../docs/make/wget.md)<a id='wget'></a>**<br>
+  * **[Wget 1.21.2/1.25.0 (binary only)](../../docs/make/wget.md)<a id='wget'></a>**<br>
     GNU Wget is a free software package for retrieving files using HTTP, HTTPS and FTP, the most widely-used Internet protocols. It is a non-interactive commandline tool, so it may easily be called from scripts, cron jobs, terminals, etc.
 
   * **[Whois 5.6.6 (binary only)](../../docs/make/whois.md)<a id='whois'></a>**<br>
@@ -1078,7 +1087,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
     WireGuard is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography. It aims to be faster, simpler, leaner, and more useful than IPSec, while avoiding the massive headache. It intends to be considerably more performant than OpenVPN. WireGuard is designed as a general purpose VPN for running on embedded interfaces and super computers alike, fit for many different circumstances. Initially released for the Linux kernel, it plans to be cross-platform and widely deployable. It is currently under heavy development, but already it might be regarded as the most secure, easiest to use, and simplest VPN solution in the industry.
      - [Hinweise](../../docs/make/wireguard.md#hinweise)
      - [Datendurchsatz](../../docs/make/wireguard.md#datendurchsatz)
-     - [Konfiguration für einen Wireguard-Server auf der Fritzbox mit einem PC erstellen](../../docs/make/wireguard.md#konfiguration-für-einen-wireguard-server-auf-der-fritzbox-mit-einem-pc-erstellen)
+     - [Konfiguration für einen Wireguard-Server auf der Fritzbox mit einem PC erstellen](../../docs/make/wireguard.md#konfiguration-fur-einen-wireguard-server-auf-der-fritzbox-mit-einem-pc-erstellen)
 
   * **[wireguard-linux-compat 1.0.20220627](../../docs/make/wireguard-linux-compat.md)<a id='wireguard-linux-compat'></a>**<br>
     This package provides the kernel module required for Wireguard
@@ -1135,7 +1144,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Dateizugriffe der FritzBox ab dem Start beobachten](../../docs/make/inotify-tools.md#dateizugriffe-der-fritzbox-ab-dem-start-beobachten)
      - [Was wird von rc.inotify_tools protokolliert?](../../docs/make/inotify-tools.md#was-wird-von-rcinotify-tools-protokolliert)
      - [Ausgabeformat](../../docs/make/inotify-tools.md#ausgabeformat)
-     - [Log-Datei regelmäßig konsolidieren, um Platz zu sparen](../../docs/make/inotify-tools.md#log-datei-regelmäßig-konsolidieren-um-platz-zu-sparen)
+     - [Log-Datei regelmäßig konsolidieren, um Platz zu sparen](../../docs/make/inotify-tools.md#log-datei-regelmaßig-konsolidieren-um-platz-zu-sparen)
      - [Schlußwort](../../docs/make/inotify-tools.md#schlußwort)
 
   * **[ldd 0.1/1.0.59 (binary only)](../../docs/make/ldd.md)<a id='ldd'></a>**<br>
@@ -1146,10 +1155,10 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[ltrace 0.7.3-git/0.8.1 (binary only)](../../docs/make/ltrace.md)<a id='ltrace'></a>**<br>
     ltrace - library call tracer ltrace is a debugging tool, similar to strace, but it traces library calls instead of system calls.
-     - [ctlmgr mit ltrace auf den Zahn fühlen](../../docs/make/ltrace.md#ctlmgr-mit-ltrace-auf-den-zahn-fühlen)
+     - [ctlmgr mit ltrace auf den Zahn fühlen](../../docs/make/ltrace.md#ctlmgr-mit-ltrace-auf-den-zahn-fuhlen)
 
-  * **[Nano Shell 0.1 (binary only) - DEPRECATED](../../docs/make/nano-shell.md)<a id='nano-shell'></a>**<br>
-    Remotely execute arbitrary shell commands via URLs This tiny package enables both the AVM and Freetz web interfaces to execute user-specified commands and display their results and/or errors,
+  * **[Nano Shell 0.1 (binary only) - DEVELOPER](../../docs/make/nano-shell.md)<a id='nano-shell'></a>**<br>
+    Remotely execute arbitrary shell commands via URLs !!! WARNING WARNING WARNING WARNING WARNING WARNING WARNING WARNING !!! !!!           THIS PACKAGE IS HIGHLY UNSAFE - DONT USE IT           !!! !!! WARNING WARNING WARNING WARNING WARNING WARNING WARNING WARNING !!! Not only you could run these shell commands via URLs! Even if the URL is only reachable from local LAN, a website may cause an browser to execute commands. Additional this package has NO AUTHENTICATION. This tiny package enables both the AVM and Freetz web interfaces to execute user-specified commands and display their results and/or errors,
      - [Sicherheitshinweis](../../docs/make/nano-shell.md#sicherheitshinweis)
      - [Benutzung](../../docs/make/nano-shell.md#benutzung)
 
@@ -1208,7 +1217,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
     Makes the filesystem writeable. Changes are not reboot-persistent, unless stored on a hard disk or on flash storage media. The way mini_fo is configured here creates the overlay filesystem in the router's RAM disk, so they definitely are *not* reboot-persistent. Nonetheless, mini_fo is tremendously helpful, eliminating the need for tricks like 'mount -o bind' etc. Note: The mini_fo root filesystem will not be used if an NFS-root was mounted first (see NFS-root package). Still, both packages can be installed at the same time, because mini_fo is still useful if NFS-root is decativated. This package does not work with (at least) 7390 at the moment.
      - [Konfiguration (Webinterface)](../../docs/make/mini_fo.md#konfiguration-webinterface)
      - [Konfiguration (per Hand)](../../docs/make/mini_fo.md#konfiguration-per-hand)
-     - [Mögliche Nebeneffekte](../../docs/make/mini_fo.md#mögliche-nebeneffekte)
+     - [Mögliche Nebeneffekte](../../docs/make/mini_fo.md#mogliche-nebeneffekte)
      - [Restore original file](../../docs/make/mini_fo.md#restore-original-file)
 
   * **[MySQL 6.0.11-alpha - DEPRECATED](../../docs/make/mysql.md)<a id='mysql'></a>**<br>
@@ -1224,9 +1233,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Installation und Konfiguration](../../docs/make/sane-backends.md#installation-und-konfiguration)
      - [Nutzung vom PC unter Linux/Windows](../../docs/make/sane-backends.md#nutzung-vom-pc-unter-linuxwindows)
      - [Scannen funktioniert nicht](../../docs/make/sane-backends.md#scannen-funktioniert-nicht)
-     - [Probleme und Lösungen](../../docs/make/sane-backends.md#probleme-und-lösungen)
-     - [Einschränkungen und Hinweise](../../docs/make/sane-backends.md#einschränkungen-und-hinweise)
-     - [Hinweise zu speziellen Geräten](../../docs/make/sane-backends.md#hinweise-zu-speziellen-geräten)
+     - [Probleme und Lösungen](../../docs/make/sane-backends.md#probleme-und-losungen)
+     - [Einschränkungen und Hinweise](../../docs/make/sane-backends.md#einschrankungen-und-hinweise)
+     - [Hinweise zu speziellen Geräten](../../docs/make/sane-backends.md#hinweise-zu-speziellen-geraten)
 
   * **<u>scanbuttond cvs - DEPRECATED</u><a id='scanbuttond'></a>**<br>
     Scanner button daemon. It allows you to invoke actions such as shell scripts whenever one of the scanner front panel buttons is pressed.
@@ -1245,8 +1254,8 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Packen, kopieren auf die Fritz!Box und entpacken](../../docs/make/usbroot.md#packen-kopieren-auf-die-fritzbox-und-entpacken)
      - [Freetz Configuration](../../docs/make/usbroot.md#freetz-configuration)
      - [Einbinden von Partitionen](../../docs/make/usbroot.md#einbinden-von-partitionen)
-     - [Mögliche Nebenwirkungen](../../docs/make/usbroot.md#mögliche-nebenwirkungen)
-     - [Verbesserungsmöglichkeiten](../../docs/make/usbroot.md#verbesserungsmöglichkeiten)
+     - [Mögliche Nebenwirkungen](../../docs/make/usbroot.md#mogliche-nebenwirkungen)
+     - [Verbesserungsmöglichkeiten](../../docs/make/usbroot.md#verbesserungsmoglichkeiten)
 
   * **[virtualip-cgi: Virtual IP CGI - DEPRECATED](../../docs/make/virtualip-cgi.md)<a id='virtualip'></a>**<br>
     Creates a virtual network interface. In former times this was used to comfortably open server ports on the Fritz!Box itself via AVM web interface. Nowadays the avm-firewall package is used for this task. The package is also equipped with a configuration interface for the Freetz web configurator which lets you choose the IP address and net mask of the virtual interface as well as toggle auto-start.
@@ -1270,11 +1279,11 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[AVM-firewall](../../docs/make/avm-firewall.md)<a id='avm-firewall'></a>**<br>
     For FritzOS 4.xx - 5.5x only. Configuration front-end for AVM-firewall. This front-end is used for managing firewall rules for the AVM standard firewall. You can also modify the ar7.cfg file manually. But a better way is to use this GUI.
-     - [Feature-Übersicht](../../docs/make/avm-firewall.md#feature-übersicht)
-     - [Anwendung der geänderten Regeln](../../docs/make/avm-firewall.md#anwendung-der-geänderten-regeln)
+     - [Feature-Übersicht](../../docs/make/avm-firewall.md#feature-ubersicht)
+     - [Anwendung der geänderten Regeln](../../docs/make/avm-firewall.md#anwendung-der-geanderten-regeln)
      - [Die Gefahr von Reboot-Schleifen und wie man da wieder herauskommt](../../docs/make/avm-firewall.md#die-gefahr-von-reboot-schleifen-und-wie-man-da-wieder-herauskommt)
      - [Abhilfe](../../docs/make/avm-firewall.md#abhilfe)
-     - [Anleitung, um eine versehentlich ausgelöste Reboot-Schleife zu beenden](../../docs/make/avm-firewall.md#anleitung-um-eine-versehentlich-ausgelöste-reboot-schleife-zu-beenden)
+     - [Anleitung, um eine versehentlich ausgelöste Reboot-Schleife zu beenden](../../docs/make/avm-firewall.md#anleitung-um-eine-versehentlich-ausgeloste-reboot-schleife-zu-beenden)
      - [Verweise](../../docs/make/avm-firewall.md#verweise)
 
   * **<u>AVM-forwarding</u><a id='avm-forwarding'></a>**<br>
@@ -1317,20 +1326,20 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [rsize and wsize buffers](../../docs/make/nfsd-cgi.md#rsize-and-wsize-buffers)
      - [References](../../docs/make/nfsd-cgi.md#references)
 
-  * **[NHIPT Iptables CGI 0.8.3a - DEPRECATED](../../docs/make/nhipt.md)<a id='nhipt'></a>**<br>
+  * **[NHIPT Iptables CGI 0.8.3a - DEVELOPER](../../docs/make/nhipt.md)<a id='nhipt'></a>**<br>
     New Iptables configuration interface.
      - [MOTIVATION](../../docs/make/nhipt.md#motivation)
      - [VORAUSSETZUNGEN:](../../docs/make/nhipt.md#voraussetzungen)
      - [ES STEHEN 3 PAKETE ZUR AUSWAHL:](../../docs/make/nhipt.md#es-stehen-3-pakete-zur-auswahl)
      - [nhipt.cgi.(version).tar.gz](../../docs/make/nhipt.md#nhiptcgiversiontargz)
      - [ipt.(version).tar.gz](../../docs/make/nhipt.md#iptversiontargz)
-     - [Über *make menuconfig*](../../docs/make/nhipt.md#über-make-menuconfig)
+     - [Über *make menuconfig*](../../docs/make/nhipt.md#uber-make-menuconfig)
      - [ARBEITSWEISE:](../../docs/make/nhipt.md#arbeitsweise)
      - [Tipps & Literatur:](../../docs/make/nhipt.md#tipps--literatur)
      - [Bootprozess](../../docs/make/nhipt.md#bootprozess)
      - [Konfigurationsdatei](../../docs/make/nhipt.md#konfigurationsdatei)
      - [Dateien im freetz Paket](../../docs/make/nhipt.md#dateien-im-freetz-paket)
-     - [GUT GEMEINTE RATSCHLÄGE:](../../docs/make/nhipt.md#gut-gemeinte-ratschläge)
+     - [GUT GEMEINTE RATSCHLÄGE:](../../docs/make/nhipt.md#gut-gemeinte-ratschlage)
      - [DOWNLOAD](../../docs/make/nhipt.md#download)
      - [BEKANNTE PROBLEME](../../docs/make/nhipt.md#bekannte-probleme)
      - [SCREENSHOTS](../../docs/make/nhipt.md#screenshots)
@@ -1357,12 +1366,12 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
      - [Einstellungen WebGUI](../../docs/make/rrdstats.md#einstellungen-webgui)
      - [DigiTemp](../../docs/make/rrdstats.md#digitemp)
      - [Kabelmodem](../../docs/make/rrdstats.md#kabelmodem)
-     - [Loggen der Kanäle](../../docs/make/rrdstats.md#loggen-der-kanäle)
+     - [Loggen der Kanäle](../../docs/make/rrdstats.md#loggen-der-kanale)
      - [Kabelsegment](../../docs/make/rrdstats.md#kabelsegment)
      - [SmartHome](../../docs/make/rrdstats.md#smarthome)
      - [Script aha.sh](../../docs/make/rrdstats.md#script-ahash)
      - [Datenbanken](../../docs/make/rrdstats.md#datenbanken)
-     - [Dateiübersicht (unvollständig)](../../docs/make/rrdstats.md#dateiübersicht-unvollständig)
+     - [Dateiübersicht (unvollständig)](../../docs/make/rrdstats.md#dateiubersicht-unvollstandig)
      - [BUGS](../../docs/make/rrdstats.md#bugs)
 
   * **[spindown-cgi](../../docs/make/spindown-cgi.md)<a id='spindown'></a>**<br>

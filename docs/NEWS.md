@@ -1,5 +1,34 @@
 # Neuigkeiten
 
+### 2026-11-29
+Nochmal der Hinweis: Das Standardloginverfahren wurde zum webbasierten `new-login` geändert.<br>
+Die Passwortverschlüsselung vom alten und neuen Verfahren ist nicht kompatibel.
+Daher ist nach einem Update das Passwort entweder `freetz` oder falls verfügbar
+das AVM-Gerätepasswort vom Boden des Gerätes.<br>
+Es kann auch schon vor dem Updaten von Freetz ein eigenes Passwort gesetzt werden.<br>
+
+Siehe<br>
+
+   - [b0a475a7](https://github.com/Freetz-NG/freetz-ng/commit/b0a475a7799ec9529523ed2d2440c1b13622a008)<br>
+   - [Passwort setzen](https://freetz-ng.github.io/freetz-ng/make/mod/#passwort-zurucksetzen)<br>
+
+### 2026-11-21
+In der letzten Zeit hat es Sicherheitsverbesserungen rund um das Freetz-Webinterface gegeben.
+Es wurden `modcgi` und `haserl` gepatch und ein CSRF-Schutz eingebaut.
+Außerdem gab es viele Korrekturen rund um `new-login`, ein webbasiertes Loginverfahren mit SID und Timeout.
+Dieses Loginverfahren ist nun das Standardloginverfahren und kann wenn nötig wieder im Freetz-Webif deaktiviert werden.
+Falls `new-login` noch nie konfiguriert wurde ist das Standardpasswort bei alten Geräten `freetz`,
+bei neueren Geräten mit `webgui_pass` ist es das auf den Boden der Fritzbox gedruckte AVM-Passwort!<br>
+Außerdem wurde das Package [Stunnel](make/stunnel) überarbeitet, es ermöglicht den Zugriff auf der Freetz-Webif via HTTPS.
+In der Standardkonfiguration nutzt es der HTTPS-Zertifikat welches im Fritzos hinterlegt ist,
+also entweder ein selbst generiertes oder hochgeladenes.
+Auf das Freetz-Webif kann nach dem Starten von Stunnel über Port `:4433` statt wie bisher `:81` zugegriffen werden: `https://fritz.box:4433/`
+
+Siehe<br>
+
+   - [Passwort zurücksetzen](https://freetz-ng.github.io/freetz-ng/make/mod/#passwort-zurucksetzen)<br>
+   - [Standardloginverfahren ändern](https://freetz-ng.github.io/freetz-ng/make/mod/#standardloginverfahren-andern)<br>
+
 ### 2026-11-13
 Eine Firmware kann als "Reproducible build" (`FREETZ_REPRODUCIBLE`) gebaut werden, dh bei<br>
 gleichem GIT-Stand und gleicher .config soll immer ein identisches .image erzeugt werden.<br>
