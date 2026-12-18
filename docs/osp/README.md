@@ -156,7 +156,9 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [source-files-FRITZ.Box_5690-rtl9601-08.50.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690/source-files-FRITZ.Box_5690-rtl9601-08.50.tar.gz)
     - [source-files-FRITZ.Box_5690-rtl9601-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690/source-files-FRITZ.Box_5690-rtl9601-08.51.tar.gz)
   * fritzbox-5690-pro/
+    - [source-files-FRITZ.Box_5690_Pro-alder-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-alder-08.25.tar.gz)
     - [source-files-FRITZ.Box_5690_Pro-alder-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-alder-08.51.tar.gz)
+    - [source-files-FRITZ.Box_5690_Pro-rtl9601-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-rtl9601-08.25.tar.gz)
     - [source-files-FRITZ.Box_5690_Pro-rtl9601-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-rtl9601-08.51.tar.gz)
   * fritzbox-5690-xgs/
     - [source-files-FRITZ.Box_5690_XGS-airoha01-08.20.tar.gz](https://osp.avm.de/fritzbox/fritzbox-5690-xgs/source-files-FRITZ.Box_5690_XGS-airoha01-08.20.tar.gz)
@@ -220,6 +222,7 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [source-files-FRITZ.Box_6591_Cable-armp7-08.20.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.20.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-armp7-08.21.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.21.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-armp7-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.25.tar.gz)
+    - [source-files-FRITZ.Box_6591_Cable-armp7-08.26.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.26.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-atom-7-07.29.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atom-7-07.29.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-atomp7-07.50.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.50.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-atomp7-07.56.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.56.tar.gz)
@@ -230,6 +233,7 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [source-files-FRITZ.Box_6591_Cable-atomp7-08.20.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.20.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-atomp7-08.21.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.21.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable-atomp7-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.25.tar.gz)
+    - [source-files-FRITZ.Box_6591_Cable-atomp7-08.26.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.26.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable.atom-07.04.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable.atom-07.04.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable.atom-07.12.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable.atom-07.12.tar.gz)
     - [source-files-FRITZ.Box_6591_Cable.atom-07.13.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable.atom-07.13.tar.gz)
@@ -337,12 +341,16 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [fritz_box_6842_source_files.06.21.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6842-lte/fritz_box_6842_source_files.06.21.tar.gz)
   * fritzbox-6850-4g/
     - [source-files-FRITZ.Box_6850_4G-cortexa9-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-4g/source-files-FRITZ.Box_6850_4G-cortexa9-08.25.tar.gz)
+    - [source-files-FRITZ.Box_6850_4G-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-4g/source-files-FRITZ.Box_6850_4G-cortexa9-08.51.tar.gz)
   * fritzbox-6850-5g/
     - [source-files-FRITZ.Box_6850_5G-cortexa9-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-5g/source-files-FRITZ.Box_6850_5G-cortexa9-08.25.tar.gz)
+    - [source-files-FRITZ.Box_6850_5G-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-5g/source-files-FRITZ.Box_6850_5G-cortexa9-08.51.tar.gz)
   * fritzbox-6850-5g-v2/
     - [source-files-FRITZ.Box_6850_5G_v2-cortexa9-08.22.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-5g-v2/source-files-FRITZ.Box_6850_5G_v2-cortexa9-08.22.tar.gz)
+    - [source-files-FRITZ.Box_6850_5G_v2-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-5g-v2/source-files-FRITZ.Box_6850_5G_v2-cortexa9-08.51.tar.gz)
   * fritzbox-6850-lte/
     - [source-files-FRITZ.Box_6850_LTE-cortexa9-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-lte/source-files-FRITZ.Box_6850_LTE-cortexa9-08.25.tar.gz)
+    - [source-files-FRITZ.Box_6850_LTE-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6850-lte/source-files-FRITZ.Box_6850_LTE-cortexa9-08.51.tar.gz)
   * fritzbox-6860-5g/
     - [source-files-FRITZ.Box_6860_5G-maple-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6860-5g/source-files-FRITZ.Box_6860_5G-maple-08.25.tar.gz)
     - [source-files-FRITZ.Box_6860_5G-maple-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-6860-5g/source-files-FRITZ.Box_6860_5G-maple-08.51.tar.gz)
@@ -585,6 +593,7 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [source-files-FRITZ.Box_7590_AX-grx5-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-7590-ax/source-files-FRITZ.Box_7590_AX-grx5-08.51.tar.gz)
   * fritzbox-7620/
     - [source-files-FRITZ.Box_7620-miami-08.26.tar.gz](https://osp.avm.de/fritzbox/fritzbox-7620/source-files-FRITZ.Box_7620-miami-08.26.tar.gz)
+    - [source-files-FRITZ.Box_7620-miami-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-7620/source-files-FRITZ.Box_7620-miami-08.51.tar.gz)
   * fritzbox-7630/
     - [source-files-FRITZ.Box_7630-08.25.tar.gz](https://osp.avm.de/fritzbox/fritzbox-7630/source-files-FRITZ.Box_7630-08.25.tar.gz)
     - [source-files-FRITZ.Box_7630-08.51.tar.gz](https://osp.avm.de/fritzbox/fritzbox-7630/source-files-FRITZ.Box_7630-08.51.tar.gz)
@@ -619,19 +628,19 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
 
 ### FritzPowerline
   * fritzpowerline-1240-ax/
-    - [source-files-FRITZ.Powerline_1240_AX-maple_lowmem-08.25.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1240-ax/source-files-FRITZ.Powerline_1240_AX-maple_lowmem-08.25.tar.gz)
+    - [source-files-FRITZ.Powerline_1240_AX-maple_lowmem-08.51.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1240-ax/source-files-FRITZ.Powerline_1240_AX-maple_lowmem-08.51.tar.gz)
   * fritzpowerline-1240e/
     - [source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1240e/source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz)
   * fritzpowerline-1260/
-    - [source-files-FRITZ.Powerline_1260-cortexa9-08.25.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1260/source-files-FRITZ.Powerline_1260-cortexa9-08.25.tar.gz)
+    - [source-files-FRITZ.Powerline_1260-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1260/source-files-FRITZ.Powerline_1260-cortexa9-08.51.tar.gz)
   * fritzpowerline-1260e/
-    - [source-files-FRITZ.Powerline_1260E-cortexa9-08.25.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1260e/source-files-FRITZ.Powerline_1260E-cortexa9-08.25.tar.gz)
+    - [source-files-FRITZ.Powerline_1260E-cortexa9-08.51.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-1260e/source-files-FRITZ.Powerline_1260E-cortexa9-08.51.tar.gz)
   * fritzpowerline-540e/
     - [source-files-FRITZ.Powerline_540E-wasp-07.14.tar.gz](https://osp.avm.de/fritzpowerline/fritzpowerline-540e/source-files-FRITZ.Powerline_540E-wasp-07.14.tar.gz)
 
 ### FritzSmart
   * fritzsmart-gateway/
-    - [source-files-FRITZ.Smart_Gateway-08.50.tar.gz](https://osp.avm.de/fritzsmart/fritzsmart-gateway/source-files-FRITZ.Smart_Gateway-08.50.tar.gz)
+    - [source-files-FRITZ.Smart_Gateway-08.55.tar.gz](https://osp.avm.de/fritzsmart/fritzsmart-gateway/source-files-FRITZ.Smart_Gateway-08.55.tar.gz)
 
 ### FritzWlan
   * fritzmesh-set-1600/
@@ -665,14 +674,14 @@ Content: [FritzBox](#fritzbox) - [FritzDect](#fritzdect) - [FritzPowerline](#fri
     - [source-files-FRITZ.Repeater_3000_AX-08.25.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-3000-ax/source-files-FRITZ.Repeater_3000_AX-08.25.tar.gz)
     - [source-files-FRITZ.Repeater_3000_AX-08.51.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-3000-ax/source-files-FRITZ.Repeater_3000_AX-08.51.tar.gz)
   * fritzrepeater-600/
-    - [source-files-FRITZ.Repeater_600-08.20.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600/source-files-FRITZ.Repeater_600-08.20.tar.gz)
     - [source-files-FRITZ.Repeater_600-08.25.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600/source-files-FRITZ.Repeater_600-08.25.tar.gz)
+    - [source-files-FRITZ.Repeater_600-08.51.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600/source-files-FRITZ.Repeater_600-08.51.tar.gz)
   * fritzrepeater-6000/
     - [source-files-FRITZ.Repeater_6000-08.25.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-6000/source-files-FRITZ.Repeater_6000-08.25.tar.gz)
     - [source-files-FRITZ.Repeater_6000-08.51.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-6000/source-files-FRITZ.Repeater_6000-08.51.tar.gz)
   * fritzrepeater-600v2/
-    - [source-files-FRITZ.Repeater_600v2-08.20.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600v2/source-files-FRITZ.Repeater_600v2-08.20.tar.gz)
     - [source-files-FRITZ.Repeater_600v2-08.25.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600v2/source-files-FRITZ.Repeater_600v2-08.25.tar.gz)
+    - [source-files-FRITZ.Repeater_600v2-08.51.tar.gz](https://osp.avm.de/fritzwlan/fritzrepeater-600v2/source-files-FRITZ.Repeater_600v2-08.51.tar.gz)
   * fritzwlan-repeater-1750e/
     - [source-files-FRITZ.Box_WLAN_Repeater_1750E-07.30.tar.gz](https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Box_WLAN_Repeater_1750E-07.30.tar.gz)
     - [source-files-FRITZ.Repeater_1750E-07.32.tar.gz](https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Repeater_1750E-07.32.tar.gz)

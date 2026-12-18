@@ -16,9 +16,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
 ### C
 
-  * **[ca-bundle 2026-11-05](ca-bundle-host.md)<a id='ca-bundle-host'></a>**<br>
+  * **[ca-bundle 2026-12-03](ca-bundle-host.md)<a id='ca-bundle-host'></a>**<br>
 
-  * **[cmake 4.4.5](cmake-host.md)<a id='cmake-host'></a>**<br>
+  * **[cmake 4.4.6](cmake-host.md)<a id='cmake-host'></a>**<br>
 
   * **[config 4286648](config-host.md)<a id='config-host'></a>**<br>
 
@@ -68,7 +68,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[lzma2eva 1.0](lzma2eva-host.md)<a id='lzma2eva-host'></a>**<br>
 
-  * **[lzma2 5.8.4](lzma2-host.md)<a id='lzma2-host'></a>**<br>
+  * **[lzma2 5.8.5](lzma2-host.md)<a id='lzma2-host'></a>**<br>
 
 ### M
 
@@ -118,7 +118,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[python3-attrs 26.1.0](python3-attrs-host.md)<a id='python3-attrs-host'></a>**<br>
 
-  * **[python3 3.15.2](python3-host.md)<a id='python3-host'></a>**<br>
+  * **[python3 3.15.3](python3-host.md)<a id='python3-host'></a>**<br>
 
   * **[python3-jsonschema 4.26.0](python3-jsonschema-host.md)<a id='python3-jsonschema-host'></a>**<br>
 
@@ -152,7 +152,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[tichksum 1.0](tichksum-host.md)<a id='tichksum-host'></a>**<br>
 
-  * **[tools 2026-11-22](tools-host.md)<a id='tools-host'></a>**<br>
+  * **[tools 2026-12-12](tools-host.md)<a id='tools-host'></a>**<br>
 
 ### U
 

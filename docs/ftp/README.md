@@ -20,14 +20,14 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_4040-08.03.image](https://download.avm.de/fritzbox/fritzbox-4040/deutschland/fritz.os/FRITZ.Box_4040-08.03.image)
     - other: [FRITZ.Box_4040-08.03.image](https://download.avm.de/fritzbox/fritzbox-4040/other/fritz.os/FRITZ.Box_4040-08.03.image)
   * fritzbox-4050/
-    - deutschland: [FRITZ.Box_4050-08.51.image](https://download.avm.de/fritzbox/fritzbox-4050/deutschland/fritz.os/FRITZ.Box_4050-08.51.image)
-    - other: [FRITZ.Box_4050-08.51.image](https://download.avm.de/fritzbox/fritzbox-4050/other/fritz.os/FRITZ.Box_4050-08.51.image)
+    - deutschland: [FRITZ.Box_4050-08.55.image](https://download.avm.de/fritzbox/fritzbox-4050/deutschland/fritz.os/FRITZ.Box_4050-08.55.image)
+    - other: [FRITZ.Box_4050-08.55.image](https://download.avm.de/fritzbox/fritzbox-4050/other/fritz.os/FRITZ.Box_4050-08.55.image)
   * fritzbox-4060/
     - deutschland: [FRITZ.Box_4060-08.25.image](https://download.avm.de/fritzbox/fritzbox-4060/deutschland/fritz.os/FRITZ.Box_4060-08.25.image)
     - other: [FRITZ.Box_4060-08.25.image](https://download.avm.de/fritzbox/fritzbox-4060/other/fritz.os/FRITZ.Box_4060-08.25.image)
   * fritzbox-4630/
-    - deutschland: [FRITZ.Box_4630-08.51.image](https://download.avm.de/fritzbox/fritzbox-4630/deutschland/fritz.os/FRITZ.Box_4630-08.51.image)
-    - other: [FRITZ.Box_4630-08.51.image](https://download.avm.de/fritzbox/fritzbox-4630/other/fritz.os/FRITZ.Box_4630-08.51.image)
+    - deutschland: [FRITZ.Box_4630-08.55.image](https://download.avm.de/fritzbox/fritzbox-4630/deutschland/fritz.os/FRITZ.Box_4630-08.55.image)
+    - other: [FRITZ.Box_4630-08.55.image](https://download.avm.de/fritzbox/fritzbox-4630/other/fritz.os/FRITZ.Box_4630-08.55.image)
   * fritzbox-4690/
     - deutschland: [FRITZ.Box_4690-08.51.image](https://download.avm.de/fritzbox/fritzbox-4690/deutschland/fritz.os/FRITZ.Box_4690-08.51.image)
     - other: [FRITZ.Box_4690-08.51.image](https://download.avm.de/fritzbox/fritzbox-4690/other/fritz.os/FRITZ.Box_4690-08.51.image)
@@ -50,8 +50,8 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_5690-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690/deutschland/fritz.os/FRITZ.Box_5690-08.51.image)
     - other: [FRITZ.Box_5690-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690/other/fritz.os/FRITZ.Box_5690-08.51.image)
   * fritzbox-5690-pro/
-    - deutschland: [FRITZ.Box_5690_Pro-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690-pro/deutschland/fritz.os/FRITZ.Box_5690_Pro-08.51.image)
-    - other: [FRITZ.Box_5690_Pro-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690-pro/other/fritz.os/FRITZ.Box_5690_Pro-08.51.image)
+    - deutschland: [FRITZ.Box_5690_Pro-08.55.image](https://download.avm.de/fritzbox/fritzbox-5690-pro/deutschland/fritz.os/FRITZ.Box_5690_Pro-08.55.image)
+    - other: [FRITZ.Box_5690_Pro-08.55.image](https://download.avm.de/fritzbox/fritzbox-5690-pro/other/fritz.os/FRITZ.Box_5690_Pro-08.55.image)
   * fritzbox-5690-xgs/
     - deutschland: [FRITZ.Box_5690_XGS-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690-xgs/deutschland/fritz.os/FRITZ.Box_5690_XGS-08.51.image)
     - other: [FRITZ.Box_5690_XGS-08.51.image](https://download.avm.de/fritzbox/fritzbox-5690-xgs/other/fritz.os/FRITZ.Box_5690_XGS-08.51.image)
@@ -64,8 +64,8 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_6590_Cable-07.57.image](https://download.avm.de/fritzbox/fritzbox-6590-cable/deutschland/fritz.os/FRITZ.Box_6590_Cable-07.57.image)
     - other: [FRITZ.Box_6590_Cable-07.57.image](https://download.avm.de/fritzbox/fritzbox-6590-cable/other/fritz.os/FRITZ.Box_6590_Cable-07.57.image)
   * fritzbox-6591-cable/
-    - deutschland: [FRITZ.Box_6591_Cable-08.25.image](https://download.avm.de/fritzbox/fritzbox-6591-cable/deutschland/fritz.os/FRITZ.Box_6591_Cable-08.25.image)
-    - other: [FRITZ.Box_6591_Cable-08.25.image](https://download.avm.de/fritzbox/fritzbox-6591-cable/other/fritz.os/FRITZ.Box_6591_Cable-08.25.image)
+    - deutschland: [FRITZ.Box_6591_Cable-08.26.image](https://download.avm.de/fritzbox/fritzbox-6591-cable/deutschland/fritz.os/FRITZ.Box_6591_Cable-08.26.image)
+    - other: [FRITZ.Box_6591_Cable-08.26.image](https://download.avm.de/fritzbox/fritzbox-6591-cable/other/fritz.os/FRITZ.Box_6591_Cable-08.26.image)
   * fritzbox-6660-cable/
     - deutschland: [FRITZ.Box_6660_Cable-08.51.image](https://download.avm.de/fritzbox/fritzbox-6660-cable/deutschland/fritz.os/FRITZ.Box_6660_Cable-08.51.image)
     - other: [FRITZ.Box_6660_Cable-08.51.image](https://download.avm.de/fritzbox/fritzbox-6660-cable/other/fritz.os/FRITZ.Box_6660_Cable-08.51.image)
@@ -155,16 +155,16 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_7430-07.31.image](https://download.avm.de/fritzbox/fritzbox-7430/deutschland/fritz.os/FRITZ.Box_7430-07.31.image)
     - other: [FRITZ.Box_7430-07.31.image](https://download.avm.de/fritzbox/fritzbox-7430/other/fritz.os/FRITZ.Box_7430-07.31.image)
   * fritzbox-7490/
-    - belgium: [FRITZ.Box_7490-07.62.image](https://download.avm.de/fritzbox/fritzbox-7490/belgium/fritz.os/FRITZ.Box_7490-07.62.image)
-    - deutschland: [FRITZ.Box_7490-07.62.image](https://download.avm.de/fritzbox/fritzbox-7490/deutschland/fritz.os/FRITZ.Box_7490-07.62.image)
-    - other: [FRITZ.Box_7490-07.62.image](https://download.avm.de/fritzbox/fritzbox-7490/other/fritz.os/FRITZ.Box_7490-07.62.image)
+    - belgium: [FRITZ.Box_7490-07.63.image](https://download.avm.de/fritzbox/fritzbox-7490/belgium/fritz.os/FRITZ.Box_7490-07.63.image)
+    - deutschland: [FRITZ.Box_7490-07.63.image](https://download.avm.de/fritzbox/fritzbox-7490/deutschland/fritz.os/FRITZ.Box_7490-07.63.image)
+    - other: [FRITZ.Box_7490-07.63.image](https://download.avm.de/fritzbox/fritzbox-7490/other/fritz.os/FRITZ.Box_7490-07.63.image)
   * fritzbox-7510/
     - deutschland: [FRITZ.Box_7510-08.51.image](https://download.avm.de/fritzbox/fritzbox-7510/deutschland/fritz.os/FRITZ.Box_7510-08.51.image)
     - other: [FRITZ.Box_7510-08.51.image](https://download.avm.de/fritzbox/fritzbox-7510/other/fritz.os/FRITZ.Box_7510-08.51.image)
   * fritzbox-7520/
-    - deutschland: [FRITZ.Box_7520-08.25.image](https://download.avm.de/fritzbox/fritzbox-7520/deutschland/fritz.os/FRITZ.Box_7520-08.25.image)
+    - deutschland: [FRITZ.Box_7520-08.26.image](https://download.avm.de/fritzbox/fritzbox-7520/deutschland/fritz.os/FRITZ.Box_7520-08.26.image)
   * fritzbox-7520-B/
-    - deutschland: [FRITZ.Box_7520_B-08.25.image](https://download.avm.de/fritzbox/fritzbox-7520-B/deutschland/fritz.os/FRITZ.Box_7520_B-08.25.image)
+    - deutschland: [FRITZ.Box_7520_B-08.26.image](https://download.avm.de/fritzbox/fritzbox-7520-B/deutschland/fritz.os/FRITZ.Box_7520_B-08.26.image)
   * fritzbox-7530/
     - belgium: [FRITZ.Box_7530-08.26.image](https://download.avm.de/fritzbox/fritzbox-7530/belgium/fritz.os/FRITZ.Box_7530-08.26.image)
     - deutschland: [FRITZ.Box_7530-08.26.image](https://download.avm.de/fritzbox/fritzbox-7530/deutschland/fritz.os/FRITZ.Box_7530-08.26.image)
@@ -188,19 +188,19 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_7583_VDSL-08.26.image](https://download.avm.de/fritzbox/fritzbox-7583-vdsl/deutschland/fritz.os/FRITZ.Box_7583_VDSL-08.26.image)
     - other: [FRITZ.Box_7583_VDSL-08.26.image](https://download.avm.de/fritzbox/fritzbox-7583-vdsl/other/fritz.os/FRITZ.Box_7583_VDSL-08.26.image)
   * fritzbox-7590/
-    - deutschland: [FRITZ.Box_7590-08.51.image](https://download.avm.de/fritzbox/fritzbox-7590/deutschland/fritz.os/FRITZ.Box_7590-08.51.image)
-    - other: [FRITZ.Box_7590-08.51.image](https://download.avm.de/fritzbox/fritzbox-7590/other/fritz.os/FRITZ.Box_7590-08.51.image)
+    - deutschland: [FRITZ.Box_7590-08.55.image](https://download.avm.de/fritzbox/fritzbox-7590/deutschland/fritz.os/FRITZ.Box_7590-08.55.image)
+    - other: [FRITZ.Box_7590-08.55.image](https://download.avm.de/fritzbox/fritzbox-7590/other/fritz.os/FRITZ.Box_7590-08.55.image)
   * fritzbox-7590-ax/
-    - deutschland: [FRITZ.Box_7590_AX-08.51.image](https://download.avm.de/fritzbox/fritzbox-7590-ax/deutschland/fritz.os/FRITZ.Box_7590_AX-08.51.image)
-    - other: [FRITZ.Box_7590_AX-08.51.image](https://download.avm.de/fritzbox/fritzbox-7590-ax/other/fritz.os/FRITZ.Box_7590_AX-08.51.image)
+    - deutschland: [FRITZ.Box_7590_AX-08.55.image](https://download.avm.de/fritzbox/fritzbox-7590-ax/deutschland/fritz.os/FRITZ.Box_7590_AX-08.55.image)
+    - other: [FRITZ.Box_7590_AX-08.55.image](https://download.avm.de/fritzbox/fritzbox-7590-ax/other/fritz.os/FRITZ.Box_7590_AX-08.55.image)
   * fritzbox-7620/
-    - deutschland: [FRITZ.Box_7620-08.26.image](https://download.avm.de/fritzbox/fritzbox-7620/deutschland/fritz.os/FRITZ.Box_7620-08.26.image)
+    - deutschland: [FRITZ.Box_7620-08.51.image](https://download.avm.de/fritzbox/fritzbox-7620/deutschland/fritz.os/FRITZ.Box_7620-08.51.image)
   * fritzbox-7630/
-    - deutschland: [FRITZ.Box_7630-08.51.image](https://download.avm.de/fritzbox/fritzbox-7630/deutschland/fritz.os/FRITZ.Box_7630-08.51.image)
-    - other: [FRITZ.Box_7630-08.51.image](https://download.avm.de/fritzbox/fritzbox-7630/other/fritz.os/FRITZ.Box_7630-08.51.image)
+    - deutschland: [FRITZ.Box_7630-08.55.image](https://download.avm.de/fritzbox/fritzbox-7630/deutschland/fritz.os/FRITZ.Box_7630-08.55.image)
+    - other: [FRITZ.Box_7630-08.55.image](https://download.avm.de/fritzbox/fritzbox-7630/other/fritz.os/FRITZ.Box_7630-08.55.image)
   * fritzbox-7630-b/
-    - deutschland: [FRITZ.Box_7630_B-08.51.image](https://download.avm.de/fritzbox/fritzbox-7630-b/deutschland/fritz.os/FRITZ.Box_7630_B-08.51.image)
-    - other: [FRITZ.Box_7630_B-08.51.image](https://download.avm.de/fritzbox/fritzbox-7630-b/other/fritz.os/FRITZ.Box_7630_B-08.51.image)
+    - deutschland: [FRITZ.Box_7630_B-08.55.image](https://download.avm.de/fritzbox/fritzbox-7630-b/deutschland/fritz.os/FRITZ.Box_7630_B-08.55.image)
+    - other: [FRITZ.Box_7630_B-08.55.image](https://download.avm.de/fritzbox/fritzbox-7630-b/other/fritz.os/FRITZ.Box_7630_B-08.55.image)
   * fritzbox-7632/
     - deutschland: [FRITZ.Box_7632-08.51.image](https://download.avm.de/fritzbox/fritzbox-7632/deutschland/fritz.os/FRITZ.Box_7632-08.51.image)
     - other: [FRITZ.Box_7632-08.51.image](https://download.avm.de/fritzbox/fritzbox-7632/other/fritz.os/FRITZ.Box_7632-08.51.image)
@@ -208,11 +208,11 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Box_7682-08.51.image](https://download.avm.de/fritzbox/fritzbox-7682/deutschland/fritz.os/FRITZ.Box_7682-08.51.image)
     - other: [FRITZ.Box_7682-08.51.image](https://download.avm.de/fritzbox/fritzbox-7682/other/fritz.os/FRITZ.Box_7682-08.51.image)
   * fritzbox-7690/
-    - deutschland: [FRITZ.Box_7690-08.51.image](https://download.avm.de/fritzbox/fritzbox-7690/deutschland/fritz.os/FRITZ.Box_7690-08.51.image)
-    - other: [FRITZ.Box_7690-08.51.image](https://download.avm.de/fritzbox/fritzbox-7690/other/fritz.os/FRITZ.Box_7690-08.51.image)
+    - deutschland: [FRITZ.Box_7690-08.55.image](https://download.avm.de/fritzbox/fritzbox-7690/deutschland/fritz.os/FRITZ.Box_7690-08.55.image)
+    - other: [FRITZ.Box_7690-08.55.image](https://download.avm.de/fritzbox/fritzbox-7690/other/fritz.os/FRITZ.Box_7690-08.55.image)
   * fritzbox-dsl-fiber-7-90/
-    - deutschland: [FRITZ.Box_DSL_Fiber_7-90-08.51.image](https://download.avm.de/fritzbox/fritzbox-dsl-fiber-7-90/deutschland/fritz.os/FRITZ.Box_DSL_Fiber_7-90-08.51.image)
-    - other: [FRITZ.Box_DSL_Fiber_7-90-08.51.image](https://download.avm.de/fritzbox/fritzbox-dsl-fiber-7-90/other/fritz.os/FRITZ.Box_DSL_Fiber_7-90-08.51.image)
+    - deutschland: [FRITZ.Box_DSL_Fiber_7-90-08.55.image](https://download.avm.de/fritzbox/fritzbox-dsl-fiber-7-90/deutschland/fritz.os/FRITZ.Box_DSL_Fiber_7-90-08.55.image)
+    - other: [FRITZ.Box_DSL_Fiber_7-90-08.55.image](https://download.avm.de/fritzbox/fritzbox-dsl-fiber-7-90/other/fritz.os/FRITZ.Box_DSL_Fiber_7-90-08.55.image)
 
 ### FritzPowerline
   * fritzpowerline-1000e/
@@ -236,17 +236,17 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [fritz.powerline_1220E_cm9_3_10_00_tr069_39.image](https://download.avm.de/fritzpowerline/fritzpowerline-1220e/deutschland/fritz.os/fritz.powerline_1220E_cm9_3_10_00_tr069_39.image)
     - other: [fritz.powerline_1220E_cm9_3_10_00_tr069_39.image](https://download.avm.de/fritzpowerline/fritzpowerline-1220e/other/fritz.os/fritz.powerline_1220E_cm9_3_10_00_tr069_39.image)
   * fritzpowerline-1240-ax/
-    - deutschland: [FRITZ.Powerline_1240_AX.275.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240-ax/deutschland/fritz.os/FRITZ.Powerline_1240_AX.275.08.25.image)
-    - other: [FRITZ.Powerline_1240_AX.275.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240-ax/other/fritz.os/FRITZ.Powerline_1240_AX.275.08.25.image)
+    - deutschland: [FRITZ.Powerline_1240_AX.275.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240-ax/deutschland/fritz.os/FRITZ.Powerline_1240_AX.275.08.51.image)
+    - other: [FRITZ.Powerline_1240_AX.275.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240-ax/other/fritz.os/FRITZ.Powerline_1240_AX.275.08.51.image)
   * fritzpowerline-1240e/
     - deutschland: [FRITZ.Powerline_1240E.150.07.16.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240e/deutschland/fritz.os/FRITZ.Powerline_1240E.150.07.16.image)
     - other: [FRITZ.Powerline_1240E.150.07.16.image](https://download.avm.de/fritzpowerline/fritzpowerline-1240e/other/fritz.os/FRITZ.Powerline_1240E.150.07.16.image)
   * fritzpowerline-1260/
-    - deutschland: [FRITZ.Powerline_1260.249.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260/deutschland/fritz.os/FRITZ.Powerline_1260.249.08.25.image)
-    - other: [FRITZ.Powerline_1260.249.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260/other/fritz.os/FRITZ.Powerline_1260.249.08.25.image)
+    - deutschland: [FRITZ.Powerline_1260.249.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260/deutschland/fritz.os/FRITZ.Powerline_1260.249.08.51.image)
+    - other: [FRITZ.Powerline_1260.249.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260/other/fritz.os/FRITZ.Powerline_1260.249.08.51.image)
   * fritzpowerline-1260e/
-    - deutschland: [FRITZ.Powerline_1260E.157.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260e/deutschland/fritz.os/FRITZ.Powerline_1260E.157.08.25.image)
-    - other: [FRITZ.Powerline_1260E.157.08.25.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260e/other/fritz.os/FRITZ.Powerline_1260E.157.08.25.image)
+    - deutschland: [FRITZ.Powerline_1260E.157.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260e/deutschland/fritz.os/FRITZ.Powerline_1260E.157.08.51.image)
+    - other: [FRITZ.Powerline_1260E.157.08.51.image](https://download.avm.de/fritzpowerline/fritzpowerline-1260e/other/fritz.os/FRITZ.Powerline_1260E.157.08.51.image)
   * fritzpowerline-510e-a/
     - deutschland: [fritz.powerline_510E_A_150_02_24.image](https://download.avm.de/fritzpowerline/fritzpowerline-510e-a/deutschland/fritz.os/fritz.powerline_510E_A_150_02_24.image)
     - deutschland-recover: [fritz.powerline_510E_A_120_01_14.image](https://download.avm.de/fritzpowerline/fritzpowerline-510e-a/deutschland/recover/fritz.powerline_510E_A_120_01_14.image)
@@ -266,12 +266,12 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
 
 ### FritzSmart
   * fritzsmart-gateway/
-    - deutschland: [FRITZ.Smart_Gateway-08.50-Release.image](https://download.avm.de/fritzsmart/fritzsmart-gateway/deutschland/fritz.os/FRITZ.Smart_Gateway-08.50-Release.image)
+    - deutschland: [FRITZ.Smart_Gateway-08.55-Release.image](https://download.avm.de/fritzsmart/fritzsmart-gateway/deutschland/fritz.os/FRITZ.Smart_Gateway-08.55-Release.image)
 
 ### FritzWlan
   * fritzmesh-set-1600/
-    - deutschland: [FRITZ.Repeater_1200_AX_v2-08.51.image](https://download.avm.de/fritzwlan/fritzmesh-set-1600/deutschland/fritz.os/FRITZ.Repeater_1200_AX_v2-08.51.image)
-    - other: [FRITZ.Repeater_1200_AX_v2-08.51.image](https://download.avm.de/fritzwlan/fritzmesh-set-1600/other/fritz.os/FRITZ.Repeater_1200_AX_v2-08.51.image)
+    - deutschland: [FRITZ.Repeater_1200_AX_v2-08.55.image](https://download.avm.de/fritzwlan/fritzmesh-set-1600/deutschland/fritz.os/FRITZ.Repeater_1200_AX_v2-08.55.image)
+    - other: [FRITZ.Repeater_1200_AX_v2-08.55.image](https://download.avm.de/fritzwlan/fritzmesh-set-1600/other/fritz.os/FRITZ.Repeater_1200_AX_v2-08.55.image)
   * fritzmesh-set-4200/
     - deutschland: [FRITZ.Repeater_3000_AX-08.51.image](https://download.avm.de/fritzwlan/fritzmesh-set-4200/deutschland/fritz.os/FRITZ.Repeater_3000_AX-08.51.image)
     - other: [FRITZ.Repeater_3000_AX-08.51.image](https://download.avm.de/fritzwlan/fritzmesh-set-4200/other/fritz.os/FRITZ.Repeater_3000_AX-08.51.image)
@@ -279,8 +279,9 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Repeater_1200-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-1200/deutschland/fritz.os/FRITZ.Repeater_1200-08.25.image)
     - other: [FRITZ.Repeater_1200-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-1200/other/fritz.os/FRITZ.Repeater_1200-08.25.image)
   * fritzrepeater-1200-ax/
-    - deutschland: [FRITZ.Repeater_1200_AX-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-1200-ax/deutschland/fritz.os/FRITZ.Repeater_1200_AX-08.51.image)
-    - other: [FRITZ.Repeater_1200_AX-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-1200-ax/other/fritz.os/FRITZ.Repeater_1200_AX-08.51.image)
+    - deutschland: [FRITZ.Repeater_1200_AX-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-1200-ax/deutschland/fritz.os/FRITZ.Repeater_1200_AX-08.55.image)
+    - deutschland-recover: [FRITZ.Repeater_1200_AX-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-1200-ax/deutschland/recover/FRITZ.Repeater_1200_AX-08.55.image)
+    - other: [FRITZ.Repeater_1200_AX-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-1200-ax/other/fritz.os/FRITZ.Repeater_1200_AX-08.55.image)
   * fritzrepeater-1610-outdoor/
     - deutschland: [FRITZ.Repeater_1610_Outdoor-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-1610-outdoor/deutschland/fritz.os/FRITZ.Repeater_1610_Outdoor-08.51.image)
     - other: [FRITZ.Repeater_1610_Outdoor-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-1610-outdoor/other/fritz.os/FRITZ.Repeater_1610_Outdoor-08.51.image)
@@ -297,17 +298,17 @@ Content: [FritzBox](#fritzbox) - [FritzPowerline](#fritzpowerline) - [FritzSmart
     - deutschland: [FRITZ.Repeater_3000-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-3000/deutschland/fritz.os/FRITZ.Repeater_3000-08.25.image)
     - other: [FRITZ.Repeater_3000-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-3000/other/fritz.os/FRITZ.Repeater_3000-08.25.image)
   * fritzrepeater-3000-ax/
-    - deutschland: [FRITZ.Repeater_3000_AX-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-3000-ax/deutschland/fritz.os/FRITZ.Repeater_3000_AX-08.51.image)
-    - other: [FRITZ.Repeater_3000_AX-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-3000-ax/other/fritz.os/FRITZ.Repeater_3000_AX-08.51.image)
+    - deutschland: [FRITZ.Repeater_3000_AX-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-3000-ax/deutschland/fritz.os/FRITZ.Repeater_3000_AX-08.55.image)
+    - other: [FRITZ.Repeater_3000_AX-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-3000-ax/other/fritz.os/FRITZ.Repeater_3000_AX-08.55.image)
   * fritzrepeater-600/
-    - deutschland: [FRITZ.Repeater_600-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-600/deutschland/fritz.os/FRITZ.Repeater_600-08.25.image)
-    - other: [FRITZ.Repeater_600-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-600/other/fritz.os/FRITZ.Repeater_600-08.25.image)
+    - deutschland: [FRITZ.Repeater_600-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-600/deutschland/fritz.os/FRITZ.Repeater_600-08.51.image)
+    - other: [FRITZ.Repeater_600-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-600/other/fritz.os/FRITZ.Repeater_600-08.51.image)
   * fritzrepeater-6000/
-    - deutschland: [FRITZ.Repeater_6000-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-6000/deutschland/fritz.os/FRITZ.Repeater_6000-08.51.image)
-    - other: [FRITZ.Repeater_6000-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-6000/other/fritz.os/FRITZ.Repeater_6000-08.51.image)
+    - deutschland: [FRITZ.Repeater_6000-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-6000/deutschland/fritz.os/FRITZ.Repeater_6000-08.55.image)
+    - other: [FRITZ.Repeater_6000-08.55.image](https://download.avm.de/fritzwlan/fritzrepeater-6000/other/fritz.os/FRITZ.Repeater_6000-08.55.image)
   * fritzrepeater-600v2/
-    - deutschland: [FRITZ.Repeater_600v2-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-600v2/deutschland/fritz.os/FRITZ.Repeater_600v2-08.25.image)
-    - other: [FRITZ.Repeater_600v2-08.25.image](https://download.avm.de/fritzwlan/fritzrepeater-600v2/other/fritz.os/FRITZ.Repeater_600v2-08.25.image)
+    - deutschland: [FRITZ.Repeater_600v2-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-600v2/deutschland/fritz.os/FRITZ.Repeater_600v2-08.51.image)
+    - other: [FRITZ.Repeater_600v2-08.51.image](https://download.avm.de/fritzwlan/fritzrepeater-600v2/other/fritz.os/FRITZ.Repeater_600v2-08.51.image)
   * fritzwlan-repeater-1160/
     - deutschland: [FRITZ.Box_WLAN_Repeater_1160-07.15.image](https://download.avm.de/fritzwlan/fritzwlan-repeater-1160/deutschland/fritz.os/FRITZ.Box_WLAN_Repeater_1160-07.15.image)
     - other: [FRITZ.Box_WLAN_Repeater_1160-07.15.image](https://download.avm.de/fritzwlan/fritzwlan-repeater-1160/other/fritz.os/FRITZ.Box_WLAN_Repeater_1160-07.15.image)

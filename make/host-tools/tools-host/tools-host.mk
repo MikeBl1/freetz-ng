@@ -1,6 +1,6 @@
-$(call TOOLS_INIT, 2026-11-22)
+$(call TOOLS_INIT, 2026-12-12)
 $(PKG)_SOURCE:=tools-$($(PKG)_VERSION).tar.lzma
-$(PKG)_HASH:=49259d24ce436137267b0dc0d0b15dfdbd521b4f792b6110a2151cf5a470dfb6
+$(PKG)_HASH:=8cb7594c5bc3ebf4451d4d233331ebb3fc23927105f078355ebdf51d39b7a317
 $(PKG)_SITE:=@DLTOKEN/https://api.github.com/repos/Freetz-NG/internal/releases/tags/host-tools
 ### STEWARD:=fda77
 

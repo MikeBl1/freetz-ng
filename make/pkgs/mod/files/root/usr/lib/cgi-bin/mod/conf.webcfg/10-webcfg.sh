@@ -23,11 +23,16 @@ fi
 sec_end
 sec_begin "$(lang de:"Authentifizierung" en:"Authentification")"
 
-cgi_print_checkbox "httpd_newlogin" "$MOD_HTTPD_NEWLOGIN" "$(lang de:"Neue Loginversion mit Session-ID" en:"New login with session id")"
-if [ "$MOD_HTTPD_NEWLOGIN" == yes ]; then
+cgi_print_radiogroup_multiline "httpd_newlogin" "$MOD_HTTPD_NEWLOGIN" "$(lang de:"Anmeldeverfahren" en:"Login method"):" "" \
+	"no::$(lang de:"Alter Login: HTTP Basic Auth" en:"Old login: HTTP Basic Auth")" \
+	"yes::$(lang de:"Neuer Login: Webbasiert mit Sessions und Timeout" en:"New login: Web-based with sessions and timeout")"
+if [ "$MOD_HTTPD_NEWLOGIN" == "yes" ]; then
 echo "<p>"
 cgi_print_textline "httpd_timeout" "$MOD_HTTPD_TIMEOUT" 4 "$(lang de:"Abmeldung bei Inaktivit&auml;t:" en:"Logout on inactivity:") " " $(lang de:"Minuten (0 = kein Timeout)" en:"minutes (0 = no timeout)")"
 echo "</p>"
+cgi_print_checkbox_p "httpd_secure" "$MOD_HTTPD_SECURE" "$(lang de:"Anmeldung nur &uuml;ber HTTPS (kein HTTP)" en:"Login via HTTPS only (no HTTP)")"
+cgi_print_checkbox_p "httpd_locking" "$MOD_HTTPD_LOCKING" "$(lang de:"Session an Anmelde-IP binden" en:"Lock session to login IP")"
+cgi_print_textline_p "httpd_trusted" "$MOD_HTTPD_TRUSTED" 26/45 "$(lang de:"IP von vertrauensw&uuml;rdigem Proxy" en:"IP of trusted proxy") (X-Forwarded-For):"
 fi
 
 sec_end
@@ -90,7 +95,7 @@ echo '</p>'
 
 cgi_print_textline_p "cgi_width" "$MOD_CGI_WIDTH" 4 "$(lang de:"Breite des Hauptinhalts" en:"Width of the main content area"):"
 cgi_print_checkbox_p "show_memory_usage" "$MOD_SHOW_MEMORY_USAGE" "$(lang de:"Zeige Speicherverbrauch" en:"Show memory usage")"
-[ ! -x /usr/bin/bootmanager ] && [ "$FREETZ_AVM_PROP_INNER_FILESYSTEM_TYPE_CPIO" != "y" ] && [ -e /usr/mww/cgi-bin/system_lfs.cgi ] && \
+[ ! -x /usr/bin/bootmanager ] && [ "$FREETZ_AVM_PROP_INNER_FILESYSTEM_TYPE_CPIO" != "y" ] && [ -e /usr/mww/cgi-bin/system/system_lfs.sh ] && \
   cgi_print_checkbox_p "update_lfs" "$MOD_UPDATE_LFS" "$(lang de:"Ermittle inaktive Firmwareversion beim Booten" en:"Identify inactive firmware version at boot")"
 
 sec_end

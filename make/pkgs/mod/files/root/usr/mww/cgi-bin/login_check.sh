@@ -1,5 +1,10 @@
 #!/bin/sh
 
+. /mod/etc/conf/mod.cfg
+. /usr/lib/mod/cgi/validation.sh
+. /usr/lib/mod/cgi/login.sh
+login_set_ip
+
 WRONGPW=0
 
 SID="$(echo "$HTTP_COOKIE" | sed -n "s%.*SID=\([^\; ]*\).*%\1%p")"
@@ -16,19 +21,38 @@ if [ "$UPWHASH" == "465d0ff27bb239292778dc3a0c2f28d9" ]; then
 	WGPASS="$(sed -n 's/^webgui_pass[\t ]*//p' /proc/sys/urlader/environment)"
 	[ -n "$WGPASS" ] && UPWHASH="$(echo -n "$WGPASS" | md5sum | sed 's/ .*//')"
 fi
-myhash="$(echo -n "$SID$UPWHASH" | md5sum | sed 's/ .*//')"
 
 lastacc="$(date -r "$sidfile.tmp" +%s 2>/dev/null)"
 [ -n "$lastacc" ] && lastacc=$(( $(date +%s) - lastacc ))
 
-if [ -n "$SID" ] && [ -n "$lastacc" ] && [ "$lastacc" -ge 0 ] && [ "$lastacc" -lt 600 ] && [ "$REMOTE_ADDR" = "$IP" ] && [ "$LOGIN_HASH" = "$myhash" ]; then
+. /usr/lib/mod/cgi/csrf.sh
+
+login_check_password() {
+	flock -n 9 || csrf_error '429 Too Many Requests' 'Please try again later.'
+	local myhash="$(echo -n "$SID$UPWHASH" | md5sum | sed 's/ .*//')"
+	[ -n "$myhash" ] && [ "$LOGIN_HASH" == "$myhash" ] && return 0
+	sleep 1
+	return 1
+} 9>>"/tmp/.webcfg.${_CGI_CSRF_SCOPE:-default}.lock"
+
+if [ -n "$SID" ] && [ -n "$lastacc" ] && [ "$lastacc" -ge 0 ] && [ "$lastacc" -lt 600 ] && [ "$login_ip" == "$IP" ] && login_check_password; then
+	token="$(csrf_generate)"
+	[ "${#token}" == "64" ] || csrf_error '503 Service Unavailable' 'Cannot create CSRF token.'
+	umask 077
+	session_dir="$sidfile.sid.$$"
+	mkdir "$session_dir" || csrf_error '503 Service Unavailable' 'Cannot create login session.'
+	session_file="$session_dir/session"
+	trap 'rm -f "$session_file"; rmdir "$session_dir"' EXIT
 	{
+		echo "CSRF=$token"
 		echo -n "TICK=" ; date +%s
 		echo -n "DATE=" ; date '+%Y-%m-%dT%H:%M:%S%z'
-		echo "HOST=$REMOTE_ADDR"
+		echo "HOST=$login_ip"
 		echo "USER=$HTTP_USER_AGENT"
-	} > "$sidfile.sid"
+	} > "$session_file" || csrf_error '503 Service Unavailable' 'Cannot create login session.'
+	ln "$session_file" "$sidfile.sid" 2>/dev/null || [ -s "$sidfile.sid" ] || csrf_error '503 Service Unavailable' 'Cannot create login session.'
 	rm -f "$sidfile.tmp"
+	_CGI_CSRF_SCOPE="${_CGI_CSRF_SCOPE:-default}" mod-sessions clean
 else
 	SENDSID=""
 	QUERY_STRING=""
